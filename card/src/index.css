@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  color: #bbb;
+  min-height: 100vh;
+}
+
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #000;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.child{
+  height: 400px;
+  width: 300px;
+  background-color: #222;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 30px;
+}
+
+.top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top .left{
+  font-size: 9px;
+  background-color: #59D18D;
+  color: #000;
+  border: solid 1px black;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.top .right{
+  font-size: 12px;
+}
+
+.center{
+  display: flex;
+  flex-direction: column;
+}
+
+.center .class1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.center .class1 img{
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.center .class2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.center .class3{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.center .class3 h3{
+  padding: 5px 10px;
+  background-color: #90d4a7;
+  color: #000;
+  border: solid 1px black;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.center .class3 h3:hover{
+  padding: 5px 10px;
+  background-color: #59D18D;
+  color: #000;
+  border: solid 1px black;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.center .class4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.center .class4 h4{
+  font-size: 12px;
+  color: #bbb;
+}
+
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+}
+
+.bottom button{
+  padding: 10px 20px;
+  background-color: #3a5345;
+  color: #eee;
+  border: solid 1px black;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.bottom button:hover{
+  padding: 10px 20px;
+  background-color: #59D18D;
+  color: #000;
+  border: solid 1px black;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
